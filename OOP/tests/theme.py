@@ -1,5 +1,3 @@
-"""Unit tests for ``Vistrem.theme`` (Theme presets and equality)."""
-
 import unittest
 
 from Vistrem import Theme
