@@ -115,7 +115,7 @@ Output (excerpt):
 
 ```text
 ========================================================
-1) Bar graph - weekly temperature readings
+ Bar graph - weekly temperature readings
 ========================================================
 Weekly Temperature (C)
 ──────────────────────────
@@ -144,7 +144,7 @@ Output (excerpt):
 
 ```text
 ========================================================
-2) Line chart - temperature trend
+ Line chart - temperature trend
 ========================================================
 Temperature Trend
 ═════════════════════
@@ -174,7 +174,7 @@ Output (excerpt):
 
 ```
 ========================================================
-3) Histogram - survey age distribution
+ Histogram - survey age distribution
 ========================================================
 Age Distribution
 ────────────────────
@@ -202,7 +202,7 @@ Output (excerpt):
 
 ```
 ========================================================
-4) Scatter plot - study hours vs test score
+ Scatter plot - study hours vs test score
 ========================================================
 Study Hours vs Test Score
 -----------------------------
@@ -235,7 +235,7 @@ Output:
 
 ```
 ========================================================
-5) Composed dashboard - all panels together
+ Composed dashboard - all panels together
 ========================================================
 ## Student Performance Dashboard ##
 ========================================================
