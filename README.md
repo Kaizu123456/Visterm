@@ -429,10 +429,10 @@ Expected result: `Ran 47 tests ... OK`.
 
 | Role | Name | Responsibilities |
 |---|---|---|
-| Project lead / architecture |         | Class design, UML, packaging |
-| Core OOP developer |         | `data.py`, `charts.py`, inheritance hierarchy |
-| Features & tests developer |         | Renderers, `tests/`, `demos/demo.py` |
-| Documentation & release manager |         | `README.md`, `pyproject.toml`, PyPI publish, slides |
+| Project lead / architecture |  saballa/jacob  | Class design, UML, packaging |
+| Core OOP developer |   umonga/gulang   | `data.py`, `charts.py`, inheritance hierarchy |
+| Features & tests developer |jocob,gulang,umongan| Renderers, `tests/`, `demos/demo.py` |
+| Documentation & release manager |     saballa       | `README.md`, `pyproject.toml`, PyPI publish, slides |
 
 ## License
 
