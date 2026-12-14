@@ -1,4 +1,4 @@
-# Vistrem
+# Visterm
 
 **Zero-dependency ASCII / terminal visualization library for Python.**
 
