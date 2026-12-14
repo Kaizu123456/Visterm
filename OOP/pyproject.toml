@@ -21,8 +21,8 @@ classifiers = [
 ]
 
 [project.urls]
-Repository = "https://github.com/your-username/Vistrem"
-Documentation = "https://github.com/your-username/Vistrem#readme"
+Repository = "https://github.com/Kaizu123456/Visterm"
+Documentation = "https://github.com/Kaizu123456/Vistermm#readme"
 
 [tool.setuptools]
 packages = ["Vistrem"]
