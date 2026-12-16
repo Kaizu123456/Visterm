@@ -235,5 +235,5 @@ class TestChartImprovements(unittest.TestCase):
         self.assertIn("----------", figure.render(separator="-" * 10))
 
 
-if _name_ == "_main_":
+if __name__ == "_main_":
     unittest.main()
