@@ -14,7 +14,7 @@ Polymorphism: every subclass overrides ``render()``, so a list of mixed
 charts can be rendered through the same interface.
 """
 
-from _future_ import annotations
+from __future__ import annotations
 
 from abc import ABC, abstractmethod
 from typing import List, Optional, Sequence
@@ -75,9 +75,6 @@ class Chart(ABC):
         """Number of data points held by the chart."""
         return len(self._series)
 
-    # ------------------------------------------------------------------
-    # Polymorphic interface
-    # ------------------------------------------------------------------
     @abstractmethod
     def render(self) -> str:
         """Return the chart as a printable multi-line string."""
@@ -326,7 +323,7 @@ class Figure:
     def show(self) -> None:
         """Print the composed figure to standard output."""
         print(self.render())
-
+        
     # ------------------------------------------------------------------
     # Dunder methods
     # ------------------------------------------------------------------
