@@ -75,9 +75,6 @@ class Chart(ABC):
         """Number of data points held by the chart."""
         return len(self._series)
 
-    # ------------------------------------------------------------------
-    # Polymorphic interface
-    # ------------------------------------------------------------------
     @abstractmethod
     def render(self) -> str:
         """Return the chart as a printable multi-line string."""
@@ -326,7 +323,7 @@ class Figure:
     def show(self) -> None:
         """Print the composed figure to standard output."""
         print(self.render())
-
+        
     # ------------------------------------------------------------------
     # Dunder methods
     # ------------------------------------------------------------------
