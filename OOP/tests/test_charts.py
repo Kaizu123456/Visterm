@@ -39,6 +39,7 @@ class TestChartHierarchy(unittest.TestCase):
             BarChart("bar", self.series),
             LineChart("line", self.series),
             Histogram("hist", self.series),
+            ScatterChart("scatter", DataSeries("x", [1, 2, 3]), DataSeries("y", [3, 1, 2])),
         ]
         for chart in charts:
             self.assertIsInstance(chart.render(), str)
@@ -235,5 +236,5 @@ class TestChartImprovements(unittest.TestCase):
         self.assertIn("----------", figure.render(separator="-" * 10))
 
 
-if _name_ == "_main_":
+if __name__ == "_main_":
     unittest.main()
